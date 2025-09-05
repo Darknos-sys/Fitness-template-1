@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+/*=======================================*/
+/*Global reset*/
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-black);
+  color: var(--text-color);
+  font-family: var(--font-t);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img, video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+a:hover {
+  color: var(--secondary);
+}
+/*====================================*/
+
+:root {
+  /* Brand Colors */
+  --primary: #38FB13;
+  --secondary: #39FE15;
+  --text-color: #D8D2CE;
+  --text-secondary: #269612;
+  --bg-black: #000000;
+  --bg-secondary: #232F2D;
+
+  /* Fonts */
+  --font-h: "Montserrat", sans-serif;
+  --font-t: "Source Sans 3", sans-serif;
+
+  /* Regular shadows */
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.4);
+  --shadow-md: 0 4px 8px rgba(0,0,0,0.5);
+  --shadow-lg: 0 12px 20px rgba(0,0,0,0.7);
+
+  /* Neon Glow Shadows */
+  --glow-normal: 0 0 10px rgba(56, 251, 19, 0.6),
+                 0 0 20px rgba(56, 251, 19, 0.4);
+  --glow-strong: 0 0 15px rgba(56, 251, 19, 0.8),
+                 0 0 30px rgba(56, 251, 19, 0.7),
+                 0 0 45px rgba(56, 251, 19, 0.6);
+}
+/*================================================*/
+/*Fonts*/
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-h);
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0 0 0.5rem;
+}
+
+p {
+  font-family: var(--font-t);
+  margin-bottom: 1rem;
+}
+/*===========================================*/
+/* Button Styles */
+.btn {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  border: none;
+  border-radius: 9999px;
+  font-family: var(--font-h);
+  font-weight: 700;
+  font-size: 1rem;
+  text-align: center;
+  /*text-transform: uppercase; */
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: var(--bg-black);
+  box-shadow: 0 0 10px rgba(56, 251, 19, 0.9),
+              0 0 20px rgba(56, 251, 19, 0.8);
+}
+
+.btn-primary:hover {
+  background-color: var(--secondary);
+  color: var(--bg-black);
+  box-shadow: var(--glow-strong);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border: 1px solid var(--text-color);
+  /* For the gradient text */
+  background-image: linear-gradient(to bottom, #FFFFFF, #B0ABA6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.btn-secondary:hover {
+  border-color: var(--primary);
+  color: var(--secondary);
+  box-shadow: var(--glow-normal);
+  transform: translateY(-2px);
+}
+
+.btn-gradient {
+  background-image: linear-gradient(to right, var(--primary), #32c718);
+  color: var(--bg-black);
+  border-radius: 15px;
+  box-shadow: var(--shadow-md);
+}
+
+.btn-gradient:hover {
+  background-image: linear-gradient(to left, var(--primary), #32c718);
+  color: var(--bg-black);
+  box-shadow: var(--glow-normal);
+  transform: translateY(-2px); /* Consistent lift effect */
+}
+
+.btn-glass {
+  background: rgba(216, 210, 206, 0.1);
+  /* The magic for the blur effect */
+  -webkit-backdrop-filter: blur(10px); /* For Safari */
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(216, 210, 206, 0.2);
+  color: #FFFFFF;
+  border-radius: 15px;
+}
+
+.btn-glass:hover {
+  background: rgba(216, 210, 206, 0.2);
+  border-color: var(--primary);
+  color: white;
+  box-shadow: var(--glow-normal);
+  transform: translateY(-3px);
+}
+
+.btn-normal{
+  background-color: var(--primary);
+  color: var(--bg-black);
+}
+
+.btn-normal:hover {
+  background-color: var(--primary);
+  color: var(--bg-black);
+  box-shadow: var(--glow-normal);
+}
+
+.btn-last {
+  background-color: rgba(0, 0, 0, 0.4);
+  border: 1px solid var(--primary);
+  color: var(--secondary);
+}
+
+.btn-last:hover {
+  background-color: rgba(0, 0, 0, 0.5);
+  color: var(--primary);
+  box-shadow: var(--glow-normal);
+  transform: translateY(-2px);
+}
+
+/*==============================*/
