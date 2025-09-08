@@ -1,22 +1,42 @@
 /* Services Section Styles */
+.service-section-glow-effect {
+    position: absolute;
+    bottom: -10%; /* Adjusted for a more contained glow */
+    right: -10%; /* Adjusted for a more contained glow */
+    width: 500px; /* Reduced size for a more subtle effect */
+    height: 100px; /* Reduced size for a more subtle effect */
+    background: radial-gradient(circle at 70% 70%, rgba(56, 251, 19, 0.35) 0%, transparent 70%); /* Increased opacity for better visibility */
+    filter: blur(100px);
+    border-radius: 50%; /* Circular shape for the glow */
+    pointer-events: none; /* Ensures the glow doesn't interfere with interactions */
+    z-index: 0; /* Ensure it stays in the background */
+}
+@media (min-width: 768px) { /* Adjust size for larger screens */
+    .service-section-glow-effect {
+        width: 500px; /* Adjusted size */
+        height: 500px; /* Adjusted size */
+        bottom: -10%;
+        right: -10%;
+        background: radial-gradient(circle at 70% 70%, rgba(56, 251, 19, 0.45) 0%, transparent 60%); /* Increased opacity for larger screens */
+        filter: blur(100px);
+    }
+}
+
 .text-edge-glow {
   color: var(--primary); /* Ensures the text itself is primary green */
   text-shadow: var(--glow-strong); /* Uses the strong glow variable from global.css */
 }
 
 .service-card {
-  background-color: rgba(0, 0, 0, 0.4); /* Dark translucent background */
-  border: 1px solid rgba(56, 251, 19, 0.2); /* Subtle green border */
+  background-color: #1A1A1A; /* Darker grey background to match image */
   border-radius: 1rem; /* Rounded corners */
-  box-shadow: 0 0 10px rgba(56, 251, 19, 0.2); /* Subtle green glow */
-  /* backdrop-filter: blur(5px); /* Optional: uncomment for a slight blur effect */
-  /* -webkit-backdrop-filter: blur(5px); /* For Safari */
+  min-height: 250px; /* Enforce minimum height for consistent CTA alignment */
+  /* Removed border and box-shadow for normal state as per request */
 }
 
-/* Hover effect for cards to match the design's subtle lift and glow */
+/* Hover effect for cards */
 .service-card:hover {
-  border-color: var(--primary); /* Makes the border more prominent on hover */
-  box-shadow: var(--glow-normal); /* Enhances the glow on hover */
   transform: translateY(-3px); /* Subtle lift effect */
+  /* Removed glow border and enhanced box-shadow from hover state as per request */
 }
 

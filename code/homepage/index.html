@@ -45,7 +45,7 @@
         }
     </script>
 </head>
-<body class="bg-bgBlack text-textColor font-body">
+<body class="bg-bgBlack text-textColor font-body overflow-x-hidden">
 
     <!-- Header Section -->
     <header class="fixed top-0 left-0 w-full z-20">
@@ -128,7 +128,10 @@
     <!-- Services Section -->
     <section class="py-16 md:py-24 bg-bgBlack relative">
         <!-- Optional: Gradient overlay at the bottom for aesthetic blending -->
-        <div class="absolute bottom-0 left-0 w-full h-1/3 bg-gradient-to-t from-bgBlack to-transparent"></div>
+        <div class="absolute bottom-0 left-0 w-full h-1/3 bg-gradient-to-t from-bgBlack to-transparent z-0"></div>
+        <!-- Neon glow gradient effect -->
+        <div class="service-section-glow-effect"></div>
+
         <div class="container mx-auto px-4 relative z-10 text-center">
             <h2 class="font-heading text-4xl md:text-5xl lg:text-6xl font-extrabold mb-4">
                 Define Your <span class="text-edge-glow">Edge</span>
@@ -139,58 +142,66 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 max-w-5xl mx-auto">
                 <!-- Service Card 1: Personal Training -->
-                <div class="service-card p-8 text-left transition-all duration-300 hover:scale-105">
+                <div class="service-card flex flex-col p-6 text-left transition-all duration-300 hover:scale-105">
                     <div class="flex items-center mb-4">
-                        <i class="ri-cross-fill text-primary text-4xl mr-4 transform rotate-45"></i>
+                        <div class="flex items-center justify-center w-14 h-14 bg-[rgba(30,30,40,0.4)] rounded-[15px] border border-[rgba(255,255,255,0.1)] mr-4">
+                            <i class="ri-cross-fill text-primary text-3xl transform rotate-45"></i>
+                        </div>
                         <h3 class="font-heading text-3xl font-bold">Personal Training</h3>
                     </div>
-                    <p class="font-body text-lg mb-6 text-textColor/80">
+                    <p class="font-body text-lg mb-6 text-textColor/80 flex-grow">
                         One-on-one coaching with a tailored plan designed to shatter your personal records and forge new strengths.
                     </p>
-                    <a href="#" class="inline-flex items-center text-primary font-bold hover:text-secondary transition-colors duration-300">
-                        Start Now <i class="ri-arrow-right-line ml-2"></i>
+                    <a href="#" class="group inline-flex items-center text-primary font-bold hover:text-secondary transition-colors duration-300 mt-auto">
+                        Start Now <i class="ri-arrow-right-line ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
                     </a>
                 </div>
 
                 <!-- Service Card 2: Group Classes -->
-                <div class="service-card p-8 text-left transition-all duration-300 hover:scale-105">
+                <div class="service-card flex flex-col p-6 text-left transition-all duration-300 hover:scale-105">
                     <div class="flex items-center mb-4">
-                        <i class="ri-group-fill text-primary text-4xl mr-4"></i>
+                        <div class="flex items-center justify-center w-14 h-14 bg-[rgba(30,30,40,0.4)] rounded-[15px] border border-[rgba(255,255,255,0.1)] mr-4">
+                            <i class="ri-group-fill text-primary text-3xl"></i>
+                        </div>
                         <h3 class="font-heading text-3xl font-bold">Group Classes</h3>
                     </div>
-                    <p class="font-body text-lg mb-6 text-textColor/80">
+                    <p class="font-body text-lg mb-6 text-textColor/80 flex-grow">
                         Experience the collective energy of high-intensity group sessions that push you beyond your limits.
                     </p>
-                    <a href="#" class="inline-flex items-center text-primary font-bold hover:text-secondary transition-colors duration-300">
-                        Join a Class <i class="ri-arrow-right-line ml-2"></i>
+                    <a href="#" class="group inline-flex items-center text-primary font-bold hover:text-secondary transition-colors duration-300 mt-auto">
+                        Join a Class <i class="ri-arrow-right-line ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
                     </a>
                 </div>
 
                 <!-- Service Card 3: Online Coaching -->
-                <div class="service-card p-8 text-left transition-all duration-300 hover:scale-105">
+                <div class="service-card flex flex-col p-6 text-left transition-all duration-300 hover:scale-105">
                     <div class="flex items-center mb-4">
-                        <i class="ri-vidicon-line text-primary text-4xl mr-4"></i>
+                        <div class="flex items-center justify-center w-14 h-14 bg-[rgba(30,30,40,0.4)] rounded-[15px] border border-[rgba(255,255,255,0.1)] mr-4">
+                            <i class="ri-vidicon-line text-primary text-3xl"></i>
+                        </div>
                         <h3 class="font-heading text-3xl font-bold">Online Coaching</h3>
                     </div>
-                    <p class="font-body text-lg mb-6 text-textColor/80">
+                    <p class="font-body text-lg mb-6 text-textColor/80 flex-grow">
                         Access elite-level coaching from anywhere in the world. Your ultimate potential, unlocked on your terms.
                     </p>
-                    <a href="#" class="inline-flex items-center text-primary font-bold hover:text-secondary transition-colors duration-300">
-                        Get Started <i class="ri-arrow-right-line ml-2"></i>
+                    <a href="#" class="group inline-flex items-center text-primary font-bold hover:text-secondary transition-colors duration-300 mt-auto">
+                        Get Started <i class="ri-arrow-right-line ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
                     </a>
                 </div>
 
                 <!-- Service Card 4: Nutrition Guidance -->
-                <div class="service-card p-8 text-left transition-all duration-300 hover:scale-105">
+                <div class="service-card flex flex-col p-6 text-left transition-all duration-300 hover:scale-105">
                     <div class="flex items-center mb-4">
-                        <i class="ri-seedling-line text-primary text-4xl mr-4"></i>
+                        <div class="flex items-center justify-center w-14 h-14 bg-[rgba(30,30,40,0.4)] rounded-[15px] border border-[rgba(255,255,255,0.1)] mr-4">
+                            <i class="ri-seedling-line text-primary text-3xl"></i>
+                        </div>
                         <h3 class="font-heading text-3xl font-bold">Nutrition Guidance</h3>
                     </div>
-                    <p class="font-body text-lg mb-6 text-textColor/80">
+                    <p class="font-body text-lg mb-6 text-textColor/80 flex-grow">
                         Fuel your ambition with precision nutrition plans designed to complement your training and accelerate results.
                     </p>
-                    <a href="#" class="inline-flex items-center text-primary font-bold hover:text-secondary transition-colors duration-300">
-                        Learn More <i class="ri-arrow-right-line ml-2"></i>
+                    <a href="#" class="group inline-flex items-center text-primary font-bold hover:text-secondary transition-colors duration-300 mt-auto">
+                        Learn More <i class="ri-arrow-right-line ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
                     </a>
                 </div>
             </div>
