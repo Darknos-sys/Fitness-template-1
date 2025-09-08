@@ -1,0 +1,22 @@
+/* Services Section Styles */
+.text-edge-glow {
+  color: var(--primary); /* Ensures the text itself is primary green */
+  text-shadow: var(--glow-strong); /* Uses the strong glow variable from global.css */
+}
+
+.service-card {
+  background-color: rgba(0, 0, 0, 0.4); /* Dark translucent background */
+  border: 1px solid rgba(56, 251, 19, 0.2); /* Subtle green border */
+  border-radius: 1rem; /* Rounded corners */
+  box-shadow: 0 0 10px rgba(56, 251, 19, 0.2); /* Subtle green glow */
+  /* backdrop-filter: blur(5px); /* Optional: uncomment for a slight blur effect */
+  /* -webkit-backdrop-filter: blur(5px); /* For Safari */
+}
+
+/* Hover effect for cards to match the design's subtle lift and glow */
+.service-card:hover {
+  border-color: var(--primary); /* Makes the border more prominent on hover */
+  box-shadow: var(--glow-normal); /* Enhances the glow on hover */
+  transform: translateY(-3px); /* Subtle lift effect */
+}
+

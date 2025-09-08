@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+
+    <!-- Remix Icons CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS Files -->
+    <link rel="stylesheet" href="../global.css">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Tailwind CSS Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#38FB13',
+                        secondary: '#39FE15',
+                        textColor: '#D8D2CE',
+                        textSecondary: '#269612',
+                        bgBlack: '#000000',
+                        bgSecondary: '#232F2D',
+                    },
+                    fontFamily: {
+                        heading: ['Montserrat', 'sans-serif'],
+                        body: ['Source Sans 3', 'sans-serif'],
+                    },
+                    // Shadows from global.css can be used directly as custom CSS properties
+                    // in global.css or applied via utility classes if more specific.
+                    // Tailwind's default shadow utility might not perfectly match
+                    // the complex glow effects.
+                },
+                boxShadow: {
+                    'glow-normal': 'var(--glow-normal)',
+                    'glow-strong': 'var(--glow-strong)',
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-bgBlack text-textColor font-body">
+
+    <!-- Header Section -->
+    <header class="fixed top-0 left-0 w-full z-20">
+        <nav id="main-nav" class="relative flex items-center justify-between px-4 py-3 mx-auto mt-4 max-w-7xl bg-transparent backdrop-blur-none transition-all duration-300 rounded-full sm:px-8 lg:px-12">
+            <!-- Logo -->
+            <a href="#" class="flex items-center space-x-2">
+                <i class="ri-body-scan-line text-primary text-2xl"></i>
+                <span class="text-textColor font-heading text-xl font-bold">FitFusion</span>
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-textColor focus:outline-none">
+                    <i class="ri-menu-3-fill text-3xl"></i>
+                </button>
+            </div>
+
+            <!-- Desktop Nav Links -->
+            <ul class="hidden md:flex items-center space-x-8 font-body text-textColor">
+                <li><a href="#" class="hover:text-primary transition-colors duration-300">Home</a></li>
+                <li><a href="#" class="hover:text-primary transition-colors duration-300">About</a></li>
+                <li><a href="#" class="hover:text-primary transition-colors duration-300">Services</a></li>
+                <li><a href="#" class="hover:text-primary transition-colors duration-300">Testimonial</a></li>
+                <li><a href="#" class="hover:text-primary transition-colors duration-300">Pricing</a></li>
+                <li><a href="#" class="hover:text-primary transition-colors duration-300">Contact</a></li>
+                <li><a href="#" class="btn btn-primary ml-4">Book a Session</a></li>
+            </ul>
+        </nav>
+
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu-overlay" class="fixed inset-0 bg-black/50 z-40 hidden md:hidden"></div>
+
+        <!-- Mobile Sidebar Menu -->
+        <div id="mobile-menu" class="fixed top-0 right-0 w-3/4 max-w-sm h-full bg-bgBlack/40 backdrop-blur-xl transform translate-x-full transition-transform duration-300 ease-in-out z-50 md:hidden">
+            <div class="flex justify-end p-6">
+                <button id="close-mobile-menu-button" class="text-textColor focus:outline-none">
+                    <i class="ri-close-line text-3xl"></i>
+                </button>
+            </div>
+            <ul class="flex flex-col font-body text-textColor">
+                <li><a href="#" class="block w-full px-6 py-3 border-b border-gray-700/40 hover:text-primary transition-colors duration-300">Home</a></li>
+                <li><a href="#" class="block w-full px-6 py-3 border-b border-gray-700/40 hover:text-primary transition-colors duration-300">About</a></li>
+                <li><a href="#" class="block w-full px-6 py-3 border-b border-gray-700/40 hover:text-primary transition-colors duration-300">Services</a></li>
+                <li><a href="#" class="block w-full px-6 py-3 border-b border-gray-700/40 hover:text-primary transition-colors duration-300">Testimonial</a></li>
+                <li><a href="#" class="block w-full px-6 py-3 border-b border-gray-700/40 hover:text-primary transition-colors duration-300">Pricing</a></li>
+                <li><a href="#" class="block w-full px-6 py-3 hover:text-primary transition-colors duration-300">Contact</a></li>
+            </ul>
+            <div class="mt-8 text-center px-6">
+                <a href="#" class="btn btn-primary w-full max-w-xs mx-auto block">Book a Session</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0">
+            <img src="../../assets/img/hero.jpeg" alt="Fitness Journey" class="w-full h-full object-cover opacity-50">
+            <!-- Optional: Gradient overlay for better text readability -->
+            <div class="absolute inset-0 bg-gradient-to-t from-bgBlack to-transparent"></div>
+        </div>
+
+        <!-- Content -->
+        <div class="container mx-auto px-4 relative z-10 text-textColor">
+            <div class="max-w-xl">
+                <h1 class="font-heading text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tight mb-6">
+                    Elevate Your <span class="text-primary">Fitness</span> Journey
+                </h1>
+                <p class="font-body text-lg md:text-xl mb-10 leading-relaxed max-w-md">
+                    Transform your body and mind with personalized training programs designed to help you achieve your fitness goals.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#" class="btn btn-primary">Get Started</a>
+                    <a href="#" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-16 md:py-24 bg-bgBlack relative">
+        <!-- Optional: Gradient overlay at the bottom for aesthetic blending -->
+        <div class="absolute bottom-0 left-0 w-full h-1/3 bg-gradient-to-t from-bgBlack to-transparent"></div>
+        <div class="container mx-auto px-4 relative z-10 text-center">
+            <h2 class="font-heading text-4xl md:text-5xl lg:text-6xl font-extrabold mb-4">
+                Define Your <span class="text-edge-glow">Edge</span>
+            </h2>
+            <p class="font-body text-lg md:text-xl text-textColor max-w-2xl mx-auto mb-16 leading-relaxed">
+                Our programs are precision-engineered to unlock your potential. Discover a training methodology that evolves with you.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 max-w-5xl mx-auto">
+                <!-- Service Card 1: Personal Training -->
+                <div class="service-card p-8 text-left transition-all duration-300 hover:scale-105">
+                    <div class="flex items-center mb-4">
+                        <i class="ri-cross-fill text-primary text-4xl mr-4 transform rotate-45"></i>
+                        <h3 class="font-heading text-3xl font-bold">Personal Training</h3>
+                    </div>
+                    <p class="font-body text-lg mb-6 text-textColor/80">
+                        One-on-one coaching with a tailored plan designed to shatter your personal records and forge new strengths.
+                    </p>
+                    <a href="#" class="inline-flex items-center text-primary font-bold hover:text-secondary transition-colors duration-300">
+                        Start Now <i class="ri-arrow-right-line ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- Service Card 2: Group Classes -->
+                <div class="service-card p-8 text-left transition-all duration-300 hover:scale-105">
+                    <div class="flex items-center mb-4">
+                        <i class="ri-group-fill text-primary text-4xl mr-4"></i>
+                        <h3 class="font-heading text-3xl font-bold">Group Classes</h3>
+                    </div>
+                    <p class="font-body text-lg mb-6 text-textColor/80">
+                        Experience the collective energy of high-intensity group sessions that push you beyond your limits.
+                    </p>
+                    <a href="#" class="inline-flex items-center text-primary font-bold hover:text-secondary transition-colors duration-300">
+                        Join a Class <i class="ri-arrow-right-line ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- Service Card 3: Online Coaching -->
+                <div class="service-card p-8 text-left transition-all duration-300 hover:scale-105">
+                    <div class="flex items-center mb-4">
+                        <i class="ri-vidicon-line text-primary text-4xl mr-4"></i>
+                        <h3 class="font-heading text-3xl font-bold">Online Coaching</h3>
+                    </div>
+                    <p class="font-body text-lg mb-6 text-textColor/80">
+                        Access elite-level coaching from anywhere in the world. Your ultimate potential, unlocked on your terms.
+                    </p>
+                    <a href="#" class="inline-flex items-center text-primary font-bold hover:text-secondary transition-colors duration-300">
+                        Get Started <i class="ri-arrow-right-line ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- Service Card 4: Nutrition Guidance -->
+                <div class="service-card p-8 text-left transition-all duration-300 hover:scale-105">
+                    <div class="flex items-center mb-4">
+                        <i class="ri-seedling-line text-primary text-4xl mr-4"></i>
+                        <h3 class="font-heading text-3xl font-bold">Nutrition Guidance</h3>
+                    </div>
+                    <p class="font-body text-lg mb-6 text-textColor/80">
+                        Fuel your ambition with precision nutrition plans designed to complement your training and accelerate results.
+                    </p>
+                    <a href="#" class="inline-flex items-center text-primary font-bold hover:text-secondary transition-colors duration-300">
+                        Learn More <i class="ri-arrow-right-line ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main JavaScript File -->
+    <script src="../main.js"></script>
+</body>
+</html>
